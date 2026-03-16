@@ -289,11 +289,11 @@ export default function Home() {
   };
 
   return (
-    <div className="flex h-screen w-full bg-[#FAFAFA] text-zinc-800 font-sans overflow-hidden">
+    <div className="flex flex-col md:flex-row h-[100dvh] w-full bg-[#FAFAFA] text-zinc-800 font-sans overflow-hidden">
       
       {/* Sidebar - Transcription */}
-      <aside className="w-80 md:w-96 bg-white border-r border-zinc-100 shadow-[2px_0_8px_rgba(0,0,0,0.02)] flex flex-col h-full z-10">
-        <div className="p-6 border-b border-zinc-100">
+      <aside className="w-full md:w-96 bg-white border-b md:border-b-0 md:border-r border-zinc-100 shadow-[0_2px_8px_rgba(0,0,0,0.02)] md:shadow-[2px_0_8px_rgba(0,0,0,0.02)] flex flex-col h-[50dvh] md:h-full z-10">
+        <div className="p-4 md:p-6 border-b border-zinc-100 shrink-0">
           <h2 className="text-xl font-medium tracking-tight">Conversation</h2>
           <p className="text-sm text-zinc-500 mt-1">Live transcription history</p>
         </div>
@@ -348,16 +348,16 @@ export default function Home() {
       </aside>
 
       {/* Main Area */}
-      <main className="flex-1 flex flex-col items-center justify-center relative px-4">
+      <main className="flex-1 flex flex-col items-center justify-center relative px-4 py-8 md:py-0 h-[50dvh] md:h-full">
         
         {/* Abstract Background pattern */}
         <div className="absolute inset-0 pointer-events-none opacity-[0.03] bg-[radial-gradient(#000_1px,transparent_1px)] [background-size:24px_24px]"></div>
         
         <div className="max-w-md w-full flex flex-col items-center text-center z-10">
-          <h1 className="text-4xl font-semibold tracking-tight mb-3 text-zinc-900">
+          <h1 className="text-3xl md:text-4xl font-semibold tracking-tight mb-3 text-zinc-900">
             Prasanna's AI
           </h1>
-          <p className="text-zinc-500 mb-12 max-w-sm text-balance">
+          <p className="text-zinc-500 mb-8 md:mb-12 max-w-sm text-balance text-sm md:text-base">
             Tap the microphone and ask a question about my experience, skills, or projects.
           </p>
 
